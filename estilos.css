@@ -2683,3 +2683,49 @@ body::before { opacity: .018; }
 @media (prefers-reduced-motion: reduce) {
     .portrait, .project, .skill-card, .timeline-card, .info-card { transition: none !important; }
 }
+main, .site-footer { position: relative; z-index: 1; }
+.hero-aside {
+    width: 100%;
+    max-width: 430px;
+    min-height: 0;
+    overflow: visible;
+}
+.hero-aside .portrait {
+    position: relative;
+    z-index: 1;
+    left: auto;
+    bottom: auto;
+    width: min(100%, 370px);
+    margin-inline: auto;
+    padding: 8px;
+    border: 1px solid var(--accent);
+    background: var(--bg);
+    box-shadow: 8px 8px 0 rgba(157, 255, 71, .18), 0 12px 32px rgba(0, 0, 0, .4);
+}
+.hero-aside .portrait-frame { aspect-ratio: 1; padding: 0; border: 0; box-shadow: none; }
+.hero-aside .portrait-frame img { object-fit: contain; object-position: center; filter: grayscale(.18) contrast(1.04); }
+.hero-aside .portrait:hover .portrait-frame img { transform: scale(1.015); }
+.hero-aside .portrait-caption { display: flex; }
+.hero-aside .hero-note {
+    top: 22px;
+    right: -14px;
+    bottom: auto;
+    left: auto;
+    z-index: 3;
+}
+.hero-aside .hero-stack {
+    position: relative;
+    justify-content: center;
+    margin-top: 18px;
+}
+.project-grid-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 860px) {
+    .project-grid-two { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+    .hero-aside { width: min(100%, 430px); justify-self: center; }
+    .hero-aside .portrait { width: min(100%, 340px); }
+    .hero-aside .hero-note { right: -4px; top: 12px; }
+}

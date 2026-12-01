@@ -106,11 +106,8 @@ const i18n = {
             p2_tag: 'Noticias · Web',
             p2_desc: 'Sitio web de 7N Noticias.',
             p3_tag: 'Aplicación web',
-            p3_title: 'Lista de Tareas',
-            p3_desc: 'Aplicación para organizar tareas diarias con una interfaz directa y un flujo de trabajo sin fricción.',
-            p4_tag: 'Full Stack · React',
-            p4_title: 'Seguimiento de Gastos',
-            p4_desc: 'Panel para registrar ingresos y gastos, visualizar el balance y mantener el control de las finanzas personales.'
+            p3_title: 'Corrector IA',
+            p3_desc: 'Plataforma web que permite corregir textos y mejorar la redacción utilizando inteligencia artificial.',
         },
         contact: {
             eyebrow: 'Contacto',
@@ -258,9 +255,6 @@ const i18n = {
             p3_tag: 'Web app',
             p3_title: 'Task List',
             p3_desc: 'An application for organizing daily tasks with a straightforward interface and a frictionless workflow.',
-            p4_tag: 'Full Stack · React',
-            p4_title: 'Expense Tracker',
-            p4_desc: 'A dashboard to record income and expenses, visualize the balance and stay in control of personal finances.'
         },
         contact: {
             eyebrow: 'Contact',
